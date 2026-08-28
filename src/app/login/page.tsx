@@ -22,7 +22,7 @@ export default function LoginPage() {
     if (!email) {
       tempErrors.email = "Email address is required.";
     } else if (!emailRegex.test(email)) {
-      tempErrors.email = "Please enter a valid email address.";
+      tempErrors.email = " Please enter a valid email address." ;
     }
 
     if (!password) {
